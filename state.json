@@ -137,6 +137,26 @@
       "where": [
         "Delivery"
       ]
+    },
+    "6094045": {
+      "accessory": false,
+      "brand": "Pokemon",
+      "deal": null,
+      "first_seen": "2026-11-30T03:00:05+00:00",
+      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hab/hf5/169223922679838.jpg",
+      "limit": 1,
+      "price": 8.5,
+      "release": null,
+      "sku": "6094045",
+      "status": "in_stock",
+      "title": "Pokemon TCG: Mega Evolution Delta Reign Sleeved Booster - Assorted*",
+      "url": "https://www.bigw.com.au/product/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-assorted/p/6094045",
+      "was_price": null,
+      "where": [
+        "Delivery",
+        "Pick up",
+        "In stores"
+      ]
     }
   },
   "seeded": true
